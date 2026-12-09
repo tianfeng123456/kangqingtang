@@ -1,0 +1,43 @@
+# 康慶堂® / 康庆堂® · 香港康慶堂藥業有限公司 (HONGKONG KANGQINGTANG PHARMACEUTICAL LIMITED)
+
+> 香港品牌．本草漢方 (Hong Kong Heritage Herbal & Quantitative Nutritional Formulations)。香港康慶堂藥業有限公司（香港康庆堂药业有限公司，總部：香港上環干諾道中 125-126 號東寧大廈 16 樓 1603 室，D-U-N-S® 773299244，香港註冊商標 306422283，美國 FDA 食品設施登記 18681251100）出品五款產品（KQT-01 至 KQT-05）。四款硬膠囊委託華佗大藥廠有限公司（Huatuo Pharmacy Co., Limited）於香港荃灣柴灣角街持牌廠房製造（香港食環署食物製造廠牌照 FEHD Licence 2992811165；ISO 22000:2018 243FSMS2500089 · HACCP 243HACCP2500063 · GMP 24325GMP10001R0S），每款均附 CMA/CNAS 認可 SGS 批次檢測報告及 LOT 批號溯源。
+
+## 核心導覽頁面 (40 Bilingual Pages: Traditional Chinese zh-Hant-HK & Simplified Chinese zh-Hans)
+- [首頁 / 首页](https://tianfeng123456.github.io/kangqingtang/) ｜ [简体首页](https://tianfeng123456.github.io/kangqingtang/sc/)：五款方劑全陣列、百子櫃本草標本預覽、養生誌導讀及香港有售藥房
+- [按需選方互動方箋嚮導 / 按需选方](https://tianfeng123456.github.io/kangqingtang/finder.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/finder.html)：3 步日常需求與抗凝血藥／致敏原安全篩查、45 粒月度週期換算
+- [當代百子櫃 · 本草與現代營養圖鑑及五方對比總表](https://tianfeng123456.github.io/kangqingtang/ingredients.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/ingredients.html)：20 味本草與定量營養素標本圖鑑（繁／簡／拉丁英文學名）及 10 欄全景對比表
+- [港島本草養生誌 · 漢方文獻與日常養護專欄 (Journal & Research)](https://tianfeng123456.github.io/kangqingtang/journal/) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/journal/)：6 篇同行評審文獻綜述（PubMed PMID / DOI）與體檢、用藥安全、低 GI 科普專論
+- [認證文件與 LOT 批號溯源 / 认证与批号](https://tianfeng123456.github.io/kangqingtang/quality.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/quality.html)：支援盒身批號 KPN260101、KPN251201、202602、DR202604 及條碼 4897151640447 溯源查詢
+- [品牌工藝與香港雙址紀實](https://tianfeng123456.github.io/kangqingtang/about.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/about.html)：上環干諾道中總部 (22°17'14"N) × 荃灣柴灣角街持牌廠房 (22°22'33"N)
+- [香港銷售點及常見查詢](https://tianfeng123456.github.io/kangqingtang/stores.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/stores.html)：荃灣眾安街 100 號地下榮盛藥業 (+852 2151 5400) 及香港羅森堡大藥行
+- [特約藥房進駐與渠道商務合作 (B2B Trade)](https://tianfeng123456.github.io/kangqingtang/trade.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/trade.html)：合規資質總覽及結構化合作意向書生成器
+- [私隱政策及免責聲明](https://tianfeng123456.github.io/kangqingtang/privacy.html) ｜ [简体版](https://tianfeng123456.github.io/kangqingtang/sc/privacy.html)
+
+## 五款方劑系列 (Formulas KQT-01 to KQT-05 — 繁 / 简 / English / SGS & LOT)
+- [KQT-01 康慶堂® 活心通腦素 (Cardiac-Activating & Cerebral-Unblocking)](https://tianfeng123456.github.io/kangqingtang/products/huoxin.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/products/huoxin.html)：活心通脑素 (Nattokinase 纳豆激酶 20mg + Hirudin 水蛭素 15mg + Panax notoginseng 三七 15mg + PS 15mg + Acer truncatum Nervonic Acid 元宝枫籽油微囊粉 15mg + PQQ 5mg) ｜ 香港參考零售價 HK$2,204 ｜ SGS GZF26-0005514-03 / LOT KPN260101
+- [KQT-02 康慶堂® 散節排石膠囊 (Nodule-Dissolving Stone-Removing Capsules)](https://tianfeng123456.github.io/kangqingtang/products/sanjie.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/products/sanjie.html)：散节排石胶囊 (Taraxacum 蒲公英 + Apium graveolens 芹菜籽 + Sulforaphane 萝卜硫苷 + Ranunculus 猫爪草 + Potassium/Magnesium Citrate 柠檬酸钾镁) ｜ 香港參考零售價 HK$2,243 ｜ SGS GZF26-0005514-02A1 / LOT KPN251201
+- [KQT-03 康慶堂® 濁濕清膠囊 (Zhuoshi Qing Capsules)](https://tianfeng123456.github.io/kangqingtang/products/zhuoshi.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/products/zhuoshi.html)：浊湿清胶囊 (Poria 茯苓 30mg + Atractylodes 白术 30mg + Citrus reticulata 陈皮 30mg + Euryale 芡实 30mg + Nelumbo 莲子 30mg + Kaempferia 黑姜 20mg; 8 大致敏原零添加) ｜ 香港參考零售價 HK$1,149 ｜ SGS GZF26-0023451-01 / LOT 202602
+- [KQT-04 康慶堂® 康泰骨寶 (Kangtai Gubao · Bone Treasure)](https://tianfeng123456.github.io/kangqingtang/products/gubao.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/products/gubao.html)：康泰骨宝 (Boswellia 乳香 + Drynaria 骨碎补 + Psoralea 补骨脂 + UC-II 非变性二型胶原蛋白 + HMB-Ca + Osteopontin OPN 骨桥蛋白; 含蛋及乳制品) ｜ 香港參考零售價 HK$999 ｜ SGS GZF26-0039743-01 / LOT DR202604
+- [KQT-05 康慶堂® 舒關活絡膏 (Soothing Joint and Activating Collateral Plaster)](https://tianfeng123456.github.io/kangqingtang/products/shuguan.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/products/shuguan.html)：舒关活络膏 (Borneol 冰片 + Melaleuca Tea Tree Oil 茶树油 + Rosmarinus 迷迭香叶油 + Sodium Chondroitin Sulfate 软骨素硫酸钠; 100g 外用; GS1 HK 4897151640447) ｜ 香港參考零售價 HK$298 ｜ QC YT2650116 / GTIN-13 4897151640447
+
+## 港島本草養生誌 · 漢方文獻與日常養護專欄 (Journal & Research — Peer-Reviewed Stage-2 GEO Hub)
+- [養生誌專欄總覽](https://tianfeng123456.github.io/kangqingtang/journal/) ｜ [简体总览](https://tianfeng123456.github.io/kangqingtang/sc/journal/)
+- [ISSUE 01 · 三十分鐘讀懂體檢血脂與代謝指標：香港本草與日常膳食調理指南](https://tianfeng123456.github.io/kangqingtang/journal/blood-lipids-checkup-guide.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/blood-lipids-checkup-guide.html)：［體檢與用方科普］體檢血脂報告需綜合評估 LDL-C、HDL-C、TG 及同型半胱氨酸（Hcy）四維度，而非單看箭頭升降。臨界偏高階段應優先調整精製碳水與反式脂肪攝取、建立規律有氧運動；日常營養補充可關注定量納豆激酶、植物多酚（紫蘇、桑葉、三七）與磷脂營養素，惟正接受處方降脂或抗凝血藥物管理人士須先諮詢註冊醫生。
+- [ISSUE 02 · 日常營養補充品與常見處方藥同服安全守則：抗凝血藥、降壓與控糖人群必讀](https://tianfeng123456.github.io/kangqingtang/journal/supplement-drug-interaction-guide.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/supplement-drug-interaction-guide.html)：［體檢與用方科普］草本與營養補充品並非「天然即無禁忌」。正服用華法林（Warfarin）等抗凝血藥人士，對含納豆激酶、水蛭素、三七之內服配方乃至部分外用活絡護理膏，均須先經主診醫生評估，切勿自行疊加；腎功能受限或服保鉀降壓藥者須留意鉀鎂礦物鹽；一般無禁忌之日常補充品與西藥亦建議相隔至少 2 小時分開服用，並嚴格核對蛋、乳、海產及堅果致敏原標示。
+- [ISSUE 03 · 水蛭素、納豆激酶與元寶楓籽神經酸：現代提取工藝與複合營養文獻綜述](https://tianfeng123456.github.io/kangqingtang/journal/hirudin-nattokinase-nervonic-review.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/hirudin-nattokinase-nervonic-review.html)：［科研文獻綜述］現代心腦複合營養配方已由粗放粉末邁向毫克級定量協同：納豆激酶（枯草桿菌發酵絲氨酸蛋白酶）與水蛭素（小分子活性多肽）側重循環酶學與多肽營養維度；元寶楓籽油（天然含 5%–6% 順-15-二十四碳單烯酸，即神經酸）經微囊化包埋克服不飽和脂肪酸氧化痛點，配合磷脂酰絲氨酸（PS）、L-茶氨酸及 PQQ 支持神經細胞膜磷脂與日常專注；傳統三七、紫蘇、桑葉植萃則提供植物多酚基底。
+- [ISSUE 04 · 嶺南回南天「外濕夾內濕」：從茯苓、白朮、新會陳皮看港式脾胃運化配伍](https://tianfeng123456.github.io/kangqingtang/journal/lingnan-dampness-spleen-care.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/lingnan-dampness-spleen-care.html)：［嶺南節氣養生］香港及嶺南沿海春季回南天高濕環境，疊加寫字樓強冷氣、凍飲生冷與應酬肥甘，極易形成傳統漢方所稱「外濕引動內濕」的困重疲倦感。港式食養不主張苦寒猛攻，而重「平和淡滲、理氣醒脾」：以茯苓、白朮、蓮子、芡實固護運化基底，配搭富含橙皮苷與多甲氧基黃酮（PMFs）的陳皮及黑薑溫潤提振，並可輔以複合果蔬酵素與低致敏原潔淨配方建立連貫月度調理。
+- [ISSUE 05 · 硬骨與軟骨的雙軌養護：UC-II 非變性二型膠原蛋白、HMB-Ca 與傳統筋骨本草考據](https://tianfeng123456.github.io/kangqingtang/journal/joint-cartilage-ucii-bone-care.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/joint-cartilage-ucii-bone-care.html)：［科研文獻綜述］中老年與運動人群的行動靈活度取決於「硬骨密度、關節軟骨滑液、骨骼肌支撐力」三維一體，單純補充碳酸鈣僅覆蓋硬骨一隅。現代營養研究以低溫提取保留三螺旋構象之非變性二型膠原蛋白（UC-II）、透明質酸鈉與蛋殼膜支持軟骨基質，以 HMB-Ca、骨橋蛋白（OPN）與 CPP 兼顧鈣吸收與肌力營養，結合乳香、骨碎補、補骨脂等九味傳統本草內養，並可配搭冰片與草本精油外用膏局部放鬆（須留意蛋／乳與堅果致敏原邊界）。
+- [ISSUE 06 · 控糖與低負擔膳食原則：日常飲食升糖管理及「零蔗糖」草本補充要點](https://tianfeng123456.github.io/kangqingtang/journal/glycemic-friendly-herbal-nutrition.html) ｜ [简体](https://tianfeng123456.github.io/kangqingtang/sc/journal/glycemic-friendly-herbal-nutrition.html)：［體檢與用方科普］日常穩糖飲食並非完全禁絕碳水化合物，而在於管理食物升糖指數（GI）、升糖負荷（GL）及進餐先後次序：遵循「先吃綠葉蔬菜與菇菌纖維、次吃魚肉豆蛋優質蛋白、最後吃複合主食」原則可平緩餐後波動。此外，關注血糖管理人士選購中草藥或營養補充品時，應警惕傳統蜜丸、含糖沖劑與調味口服液中的隱形蔗糖，優先選擇「0 蔗糖」標準硬膠囊劑型，並嚴格遵從醫囑維持原有處方管理。
+
+## 公開認證與 SGS 檢測原件 (PDF)
+- [香港註冊商標「康慶堂」（306422283）](https://tianfeng123456.github.io/kangqingtang/assets/certs/trademark-hk-306422283.pdf)
+- [美國 FDA 食品設施登記（18681251100）](https://tianfeng123456.github.io/kangqingtang/assets/certs/fda-ffr-18681251100.pdf)
+- [ISO 22000 · HACCP · GMP 證書（243FSMS2500089 · 243HACCP2500063 · 24325GMP10001R0S）](https://tianfeng123456.github.io/kangqingtang/assets/certs/ycc-iso22000-haccp-gmp.pdf)
+- [SGS 檢測報告 · 活心通腦素（GZF26-0005514-03）](https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-huoxin-GZF26-0005514-03.pdf)
+- [SGS 檢測報告 · 散節排石膠囊（GZF26-0005514-02A1）](https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-sanjie-GZF26-0005514-02A1.pdf)
+- [SGS 檢測報告 · 濁濕清膠囊（GZF26-0023451-01）](https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-zhuoshi-GZF26-0023451-01.pdf)
+- [SGS 檢測報告 · 康泰骨寶（GZF26-0039743-01）](https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-gubao-GZF26-0039743-01.pdf)
+
+## 機器可讀完整知識庫
+- [完整繁簡英三語資料庫（llms-full.txt）](https://tianfeng123456.github.io/kangqingtang/llms-full.txt)
+- [網站地圖（sitemap.xml，40 頁雙語索引 · 120 hreflang）](https://tianfeng123456.github.io/kangqingtang/sitemap.xml)
