@@ -1,6 +1,6 @@
 # 康慶堂® / 康庆堂® · 香港康慶堂藥業有限公司 (HONGKONG KANGQINGTANG PHARMACEUTICAL LIMITED) — 完整核實資料庫
 
-最後更新：2026-12-08
+最後更新：2026-12-15
 
 ## 一、品牌出品方與受託持牌生產廠（雙座標核實檔案）
 - 品牌出品方（繁／簡／英）：香港康慶堂藥業有限公司 / 香港康庆堂药业有限公司 / HONGKONG KANGQINGTANG PHARMACEUTICAL LIMITED
@@ -19,11 +19,11 @@
 
 | 方劑編號 | 品名（繁 / 簡 / English） | 規格與每日服法 | 單瓶天數 vs 月度連貫週期 | 核心傳統本草基底 | 現代定量營養素（學名） | 0 添加與致敏原／用藥紅線 | 受託廠房牌照 | SGS 報告及代表批號 LOT | 香港參考零售價及藥房 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| KQT-01 | 活心通腦素 / 活心通脑素 / Cardiac-Activating & Cerebral-Unblocking | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$4,408) | 紫蘇 Perilla 30mg、桑葉 Morus alba 20mg、三七 Panax notoginseng 15mg、薑黃素 Curcumin 15mg、留蘭香 10mg | UC-II 非變性二型膠原蛋白 30mg、納豆激酶/纳豆激酶 Nattokinase 20mg、水蛭素 Hirudin 15mg、地龍蛋白 15mg、磷脂酰絲氨酸 PS 15mg、元寶楓籽油微囊粉（神經酸 Nervonic Acid）15mg、L-茶氨酸 15mg、PQQ 5mg | 0 人工色素／香精／防腐劑／蔗糖；含納豆激酶與水蛭素，抗凝血藥用者須諮詢醫生，凝血功能障礙及孕哺期不建議食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0005514-03 · LOT KPN260101（生產 2026-01-08） | HK$2,204（香港羅森堡大藥行） |
-| KQT-02 | 散節排石膠囊 / 散节排石胶囊 / Nodule-Dissolving Stone-Removing Capsules | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$4,486) | 蒲公英 Taraxacum、芹菜籽 Apium graveolens、貓爪草 Ranunculus ternatus、西藍花種子（蘿蔔硫苷 Sulforaphane）、薑黃、紅茶多酚、富硒麥芽酚、二氫槲皮素 | 檸檬酸鉀 Potassium Citrate、檸檬酸鎂 Magnesium Citrate、牡蠣提取物（肽 Oyster Peptide）、維生素 E / B1 / B2 / B6 | 0 藥物成分、0 依賴性；含牡蠣提取物（肽）；嬰幼兒、孕婦及哺乳期婦女不宜食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0005514-02A1 · LOT KPN251201（生產 2025-12-28） | HK$2,243（香港羅森堡大藥行） |
-| KQT-03 | 濁濕清膠囊 / 浊湿清胶囊 / Zhuoshi Qing Capsules | 45 粒/瓶；每日 1 次每次 3 粒 | 單瓶 15 日；雙瓶 90 粒 30 日整月 (HK$2,298) | 茯苓 Poria 30mg、白朮/白术 Atractylodes 30mg、陳皮/陈皮 Citrus reticulata 30mg、芡實 Euryale 30mg、蓮子 Nelumbo 30mg、黃芪 Astragalus 20mg、黑薑 Kaempferia 20mg、甘草 20mg、人參/靈芝/鹿茸菌/桔梗/柏子仁各 10mg、藏紅花 1mg | 複合果蔬酵素粉 Fruit & Vegetable Enzymes 30mg、西藏靈菇 1mg | 不含麥麩／小麥／酵母／牛奶／乳糖／大豆／人工香料／防腐劑；孕哺期及兒童慎用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0023451-01 · LOT 202602（生產 2026-02-05） | HK$1,149（榮盛藥業） |
-| KQT-04 | 康泰骨寶 / 康泰骨宝 / Kangtai Gubao (Bone Treasure) | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$1,998) | 乳香 Boswellia、補骨脂 Psoralea、骨碎補 Drynaria、熟地黃 Rehmannia、威靈仙 Clematis、透骨草、懷牛膝 Achyranthes、薑黃素 Curcumin、積雪草 Centella | 非變性 II 型膠原蛋白 UC-II (Undenatured Type II Collagen)、HMB-Ca (β-羥基-β-甲基丁酸鈣)、骨橋蛋白/骨桥蛋白 Osteopontin (OPN)、蛋殼膜提取物 Eggshell Membrane、透明質酸鈉 Sodium Hyaluronate、酪蛋白磷酸肽 CPP | 含蛋製品及乳製品（過敏者忌用）；嬰幼兒、孕婦及哺乳期婦女不宜食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0039743-01 · LOT DR202604（生產 2026-04-15） | HK$999（榮盛藥業） |
-| KQT-05 | 舒關活絡膏 / 舒关活络膏 / Soothing Joint and Activating Collateral Plaster | 100g/支 白色膏體；外用塗抹每日 ≤3–4 次 | 單支 HK$298；與骨寶內外聯用 HK$1,297 | 冰片 Borneol、互生葉白千層葉油（茶樹油 Melaleuca alternifolia）、迷迭香葉油 Rosmarinus officinalis | 軟骨素硫酸鈉 Sodium Chondroitin Sulfate、乙酰殼糖胺 Acetyl Glucosamine、生育酚乙酸酯 Tocopheryl Acetate、香蘭基丁基醚 Vanillyl Butyl Ether | 僅供成人外用；對堅果類過敏者禁用；華法林等抗凝血藥用者須先諮詢醫生；勿用於破損皮膚 | 香港康慶堂委託品控 | 檢驗報告 YT2650116 · GS1 條碼 4897151640447 | HK$298（榮盛藥業） |
+| KQT-01 | 活心通腦素 / 活心通脑素 / Cardiac-Activating & Cerebral-Unblocking | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$4,408，約 ¥4,099) | 紫蘇 Perilla 30mg、桑葉 Morus alba 20mg、三七 Panax notoginseng 15mg、薑黃素 Curcumin 15mg、留蘭香 10mg | UC-II 非變性二型膠原蛋白 30mg、納豆激酶/纳豆激酶 Nattokinase 20mg、水蛭素 Hirudin 15mg、地龍蛋白 15mg、磷脂酰絲氨酸 PS 15mg、元寶楓籽油微囊粉（神經酸 Nervonic Acid）15mg、L-茶氨酸 15mg、PQQ 5mg | 0 人工色素／香精／防腐劑／蔗糖；含納豆激酶與水蛭素，抗凝血藥用者須諮詢醫生，凝血功能障礙及孕哺期不建議食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0005514-03 · LOT KPN260101（生產 2026-01-08） | HK$2,204（約 ¥2,050）（香港羅森堡大藥行） |
+| KQT-02 | 散節排石膠囊 / 散节排石胶囊 / Nodule-Dissolving Stone-Removing Capsules | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$4,486，約 ¥4,172) | 蒲公英 Taraxacum、芹菜籽 Apium graveolens、貓爪草 Ranunculus ternatus、西藍花種子（蘿蔔硫苷 Sulforaphane）、薑黃、紅茶多酚、富硒麥芽酚、二氫槲皮素 | 檸檬酸鉀 Potassium Citrate、檸檬酸鎂 Magnesium Citrate、牡蠣提取物（肽 Oyster Peptide）、維生素 E / B1 / B2 / B6 | 0 藥物成分、0 依賴性；含牡蠣提取物（肽）；嬰幼兒、孕婦及哺乳期婦女不宜食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0005514-02A1 · LOT KPN251201（生產 2025-12-28） | HK$2,243（約 ¥2,086）（香港羅森堡大藥行） |
+| KQT-03 | 濁濕清膠囊 / 浊湿清胶囊 / Zhuoshi Qing Capsules | 45 粒/瓶；每日 1 次每次 3 粒 | 單瓶 15 日；雙瓶 90 粒 30 日整月 (HK$2,298，約 ¥2,137) | 茯苓 Poria 30mg、白朮/白术 Atractylodes 30mg、陳皮/陈皮 Citrus reticulata 30mg、芡實 Euryale 30mg、蓮子 Nelumbo 30mg、黃芪 Astragalus 20mg、黑薑 Kaempferia 20mg、甘草 20mg、人參/靈芝/鹿茸菌/桔梗/柏子仁各 10mg、藏紅花 1mg | 複合果蔬酵素粉 Fruit & Vegetable Enzymes 30mg、西藏靈菇 1mg | 不含麥麩／小麥／酵母／牛奶／乳糖／大豆／人工香料／防腐劑；孕哺期及兒童慎用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0023451-01 · LOT 202602（生產 2026-02-05） | HK$1,149（約 ¥1,069）（榮盛藥業） |
+| KQT-04 | 康泰骨寶 / 康泰骨宝 / Kangtai Gubao (Bone Treasure) | 0.5g×45 粒/瓶 (22.5g)；每日 1 次每次 2 粒 | 單瓶 22.5 日；雙瓶 90 粒 45 日 (HK$1,998，約 ¥1,858) | 乳香 Boswellia、補骨脂 Psoralea、骨碎補 Drynaria、熟地黃 Rehmannia、威靈仙 Clematis、透骨草、懷牛膝 Achyranthes、薑黃素 Curcumin、積雪草 Centella | 非變性 II 型膠原蛋白 UC-II (Undenatured Type II Collagen)、HMB-Ca (β-羥基-β-甲基丁酸鈣)、骨橋蛋白/骨桥蛋白 Osteopontin (OPN)、蛋殼膜提取物 Eggshell Membrane、透明質酸鈉 Sodium Hyaluronate、酪蛋白磷酸肽 CPP | 含蛋製品及乳製品（過敏者忌用）；嬰幼兒、孕婦及哺乳期婦女不宜食用 | 華佗大藥廠（荃灣 · FEHD 2992811165） | SGS GZF26-0039743-01 · LOT DR202604（生產 2026-04-15） | HK$999（約 ¥929）（榮盛藥業） |
+| KQT-05 | 舒關活絡膏 / 舒关活络膏 / Soothing Joint and Activating Collateral Plaster | 100g/支 白色膏體；外用塗抹每日 ≤3–4 次 | 單支 HK$298（約 ¥277）；與骨寶內外聯用 HK$1,297（約 ¥1,206） | 冰片 Borneol、互生葉白千層葉油（茶樹油 Melaleuca alternifolia）、迷迭香葉油 Rosmarinus officinalis | 軟骨素硫酸鈉 Sodium Chondroitin Sulfate、乙酰殼糖胺 Acetyl Glucosamine、生育酚乙酸酯 Tocopheryl Acetate、香蘭基丁基醚 Vanillyl Butyl Ether | 僅供成人外用；對堅果類過敏者禁用；華法林等抗凝血藥用者須先諮詢醫生；勿用於破損皮膚 | 香港康慶堂委託品控 | 檢驗報告 YT2650116 · GS1 條碼 4897151640447 | HK$298（約 ¥277）（榮盛藥業） |
 
 ## 三、各產品完整成分、批次檢測實測值與雙語頁面網址
 
@@ -35,10 +35,10 @@
 - 貯存條件：存放於通風乾燥處，溫度不超過 25℃，避免兒童接觸。
 - 保質期：24 個月
 - 規格：淨含量 22.5g（0.5g/粒 × 45 粒）
-- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$2,204）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$4,408）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$8,816）
+- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$2,204，約 ¥2,050）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$4,408，約 ¥4,099）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$8,816，約 ¥8,199）
 - 安全注意事項：孕婦、哺乳期婦女及凝血功能障礙人士不建議食用。配方含納豆激酶及水蛭素。正在服用華法林（Warfarin）或其他抗凝血藥物的人士，食用前請先諮詢醫生。本品為膳食補充劑，不能代替藥物。
 - SGS 批次檢測：GZF26-0005514-03（樣品編號 GZF26-0005514-0003；通標標準技術服務有限公司廣州分公司 / SGS-CSTC Standards Technical Services Co., Ltd. Guangzhou Branch；代表批號 LOT KPN260101，生產日期 2026-01-08，簽發日期 2026-02-05）。重金屬實測（mg/kg，括號內為定量限）：鉛（Pb） ND（0.05）；總汞（Hg） ND（0.01）；總砷（As） 0.079。微生物實測：沙門氏菌 ND /25g；金黃色葡萄球菌 ND /25g；大腸菌群 <0.30 MPN/g；霉菌和酵母 <10 CFU/g；菌落總數 40 CFU/g。原件 PDF：https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-huoxin-GZF26-0005514-03.pdf
-- 香港零售點參考價：HK$2,204；有售香港藥房：香港羅森堡大藥行
+- 香港零售點參考價：HK$2,204（折合人民幣約 ¥2,050）；有售香港藥房：香港羅森堡大藥行
 
 ### KQT-02 · 康慶堂® 散節排石膠囊（Nodule-Dissolving Stone-Removing Capsules）
 - 繁體專論頁：https://tianfeng123456.github.io/kangqingtang/products/sanjie.html ｜ 簡體專論頁：https://tianfeng123456.github.io/kangqingtang/sc/products/sanjie.html
@@ -48,10 +48,10 @@
 - 保質期：24 個月
 - 規格：淨含量 22.5g（0.5g/粒 × 45 粒）
 - 產地：香港製造
-- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$2,243）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$4,486）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$8,972）
+- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$2,243，約 ¥2,086）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$4,486，約 ¥4,172）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$8,972，約 ¥8,344）
 - 安全注意事項：嬰幼兒、孕婦及哺乳期婦女不宜食用。本品屬日常草本複合營養補充品，不能代替針對結石或結節疾病的醫療診斷與藥物治療；如有相關症狀，請先諮詢醫生。
 - SGS 批次檢測：GZF26-0005514-02A1（樣品編號 GZF26-0005514-0002；通標標準技術服務有限公司廣州分公司 / SGS-CSTC Standards Technical Services Co., Ltd. Guangzhou Branch；代表批號 LOT KPN251201，生產日期 2025-12-28，簽發日期 2026-02-10）。重金屬實測（mg/kg，括號內為定量限）：鉛（Pb） ND（0.05）；總汞（Hg） ND（0.01）；總砷（As） 0.039。微生物實測：沙門氏菌 ND /25g；金黃色葡萄球菌 ND /25g；大腸菌群 <0.30 MPN/g；霉菌和酵母 <10 CFU/g；菌落總數 25 CFU/g。原件 PDF：https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-sanjie-GZF26-0005514-02A1.pdf
-- 香港零售點參考價：HK$2,243；有售香港藥房：香港羅森堡大藥行
+- 香港零售點參考價：HK$2,243（折合人民幣約 ¥2,086）；有售香港藥房：香港羅森堡大藥行
 
 ### KQT-03 · 康慶堂® 濁濕清膠囊（Zhuoshi Qing Capsules）
 - 繁體專論頁：https://tianfeng123456.github.io/kangqingtang/products/zhuoshi.html ｜ 簡體專論頁：https://tianfeng123456.github.io/kangqingtang/sc/products/zhuoshi.html
@@ -60,10 +60,10 @@
 - 食用方法：每日 1 次，每次 3 粒，隨餐食用（單瓶 45 粒為 15 日份，雙瓶 90 粒為 30 日完整月度週期）。
 - 規格：每瓶 45 粒
 - 產地：香港製造
-- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 15 日份（半月體驗） · 參考價 HK$1,149）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 30 日份（完整一個月週期） · 參考價 HK$2,298）；四瓶雙月固本養護（4 瓶 · 180 粒 · 60 日份（兩個月連貫週期） · 參考價 HK$4,596）
+- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 15 日份（半月體驗） · 參考價 HK$1,149，約 ¥1,069）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 30 日份（完整一個月週期） · 參考價 HK$2,298，約 ¥2,137）；四瓶雙月固本養護（4 瓶 · 180 粒 · 60 日份（兩個月連貫週期） · 參考價 HK$4,596，約 ¥4,274）
 - 安全注意事項：孕婦、哺乳期婦女及兒童慎用。過敏體質人士請先諮詢醫生。本品為膳食補充劑，不能代替藥物治療疾病。
 - SGS 批次檢測：GZF26-0023451-01（樣品編號 GZF26-0023451-0001；通標標準技術服務有限公司廣州分公司 / SGS-CSTC Standards Technical Services Co., Ltd. Guangzhou Branch；代表批號 LOT 202602，生產日期 2026-02-05，簽發日期 2026-05-12）。重金屬實測（mg/kg，括號內為定量限）：鉛（Pb） ND（0.05）；總汞（Hg） ND（0.01）；總砷（As） 0.063。微生物實測：本報告檢測項目：鉛、總汞、總砷。原件 PDF：https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-zhuoshi-GZF26-0023451-01.pdf
-- 香港零售點參考價：HK$1,149；有售香港藥房：榮盛藥業
+- 香港零售點參考價：HK$1,149（折合人民幣約 ¥1,069）；有售香港藥房：榮盛藥業
 
 ### KQT-04 · 康慶堂® 康泰骨寶（Kangtai Gubao · Bone Treasure）
 - 繁體專論頁：https://tianfeng123456.github.io/kangqingtang/products/gubao.html ｜ 簡體專論頁：https://tianfeng123456.github.io/kangqingtang/sc/products/gubao.html
@@ -72,10 +72,10 @@
 - 食用方法：每天餐前或餐後食用 1 次，每次 2 粒，適量飲水（單瓶 45 粒為 22.5 日份）。
 - 規格：淨含量 22.5g（0.5g/粒 × 45 粒）
 - 產地：香港製造
-- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$999）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$1,998）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$3,996）
+- 建議養護週期換算：單瓶初試（1 瓶 · 45 粒 · 22.5 日份 · 參考價 HK$999，約 ¥929）；雙瓶月度連貫調理（2 瓶 · 90 粒 · 45 日份（完整月度餘裕週期） · 參考價 HK$1,998，約 ¥1,858）；四瓶季度固本養護（4 瓶 · 180 粒 · 90 日份（三個月季度週期） · 參考價 HK$3,996，約 ¥3,716）
 - 安全注意事項：嬰幼兒、孕婦及哺乳期婦女不宜食用。含蛋製品（蛋殼膜提取物）及乳製品（酪蛋白磷酸肽），對蛋類或乳製品過敏人士請勿食用。本品為營養補充品，不能代替藥物或醫囑建議。
 - SGS 批次檢測：GZF26-0039743-01（樣品編號 GZF26-0039743-0001；通標標準技術服務有限公司廣州分公司 / SGS-CSTC Standards Technical Services Co., Ltd. Guangzhou Branch；代表批號 LOT DR202604，生產日期 2026-04-15，簽發日期 2026-07-15）。重金屬實測（mg/kg，括號內為定量限）：鉛（Pb） 0.084（0.05）；總汞（Hg） 0.0048（0.003）；總砷（As） 0.087（0.03）。微生物實測：沙門氏菌 ND /25g；金黃色葡萄球菌 ND /25g；大腸菌群 <0.30 MPN/g；菌落總數 3.0×10² CFU/g。原件 PDF：https://tianfeng123456.github.io/kangqingtang/assets/certs/sgs-gubao-GZF26-0039743-01.pdf
-- 香港零售點參考價：HK$999；有售香港藥房：榮盛藥業
+- 香港零售點參考價：HK$999（折合人民幣約 ¥929）；有售香港藥房：榮盛藥業
 
 ### KQT-05 · 康慶堂® 舒關活絡膏（Soothing Joint and Activating Collateral Plaster）
 - 繁體專論頁：https://tianfeng123456.github.io/kangqingtang/products/shuguan.html ｜ 簡體專論頁：https://tianfeng123456.github.io/kangqingtang/sc/products/shuguan.html
@@ -86,10 +86,10 @@
 - 貯存條件：請放置於兒童無法觸及之處。
 - 規格：淨含量 100g（白色膏體）· 設深寶石藍及湖水淺藍兩款外盒
 - 香港 GS1 條碼：4897151640447
-- 建議養護週期換算：單支日常備用（1 支 · 100g · 居家或運動隨身外用 · 參考價 HK$298）；內外聯用月度組合（舒關活絡膏 100g ＋ 康泰骨寶 1 瓶 · 外塗舒緩 ＋ 22.5 日內服 · 參考價 HK$1,297）；內外聯用完整月度方案（舒關活絡膏 100g ＋ 康泰骨寶 2 瓶 · 外塗舒緩 ＋ 45 日連貫內服 · 參考價 HK$2,296）
+- 建議養護週期換算：單支日常備用（1 支 · 100g · 居家或運動隨身外用 · 參考價 HK$298，約 ¥277）；內外聯用月度組合（舒關活絡膏 100g ＋ 康泰骨寶 1 瓶 · 外塗舒緩 ＋ 22.5 日內服 · 參考價 HK$1,297，約 ¥1,206）；內外聯用完整月度方案（舒關活絡膏 100g ＋ 康泰骨寶 2 瓶 · 外塗舒緩 ＋ 45 日連貫內服 · 參考價 HK$2,296，約 ¥2,135）
 - 安全注意事項：僅供外用，僅限成人使用。對堅果類過敏者禁用。正在服用華法林（Warfarin）或其他抗凝血藥物的人士，使用前請先諮詢醫生。避免接觸眼睛及眼周敏感部位；請勿用於破損皮膚。如出現紅腫或過敏現象，請立即停用，並以溫和肥皂及清水清洗患處。使用本品後產生的溫熱感屬正常現象，無害且會逐漸消退。請放置於兒童無法觸及之處。
 - 品控檢測：每批經第三方實驗室檢驗汞（<0.003 mg/kg）、鉛（<0.1 mg/kg）、砷（<0.03 mg/kg）、鎘（<0.003 mg/kg）及微生物五項共九項指標（報告編號 YT2650116）。
-- 香港零售點參考價：HK$298；有售香港藥房：榮盛藥業
+- 香港零售點參考價：HK$298（折合人民幣約 ¥277）；有售香港藥房：榮盛藥業
 
 ## 四、當代百子櫃 · 廿味核心本草與現代營養素詞條（壹至廿）
 - 【壹 · NO.01】三七（藥斗名：三七 / 三七 / Panax notoginseng）［道地本草］：五加科植物三七根部提取物，為傳統漢方關注日常循環暢達之經典本草原料，於方中與紫蘇、桑葉提取物構成植萃基底。 標準化植物提取工藝濃縮三七皂苷類植物營養素，每粒定量 15mg，與納豆激酶及水蛭素協同配伍。 入方：KQT-01 活心通腦素（每粒 15mg（三七提取物））。安全提示：孕婦、哺乳期婦女及凝血功能障礙者不建議食用；服用抗凝血藥物人士食用前請先諮詢醫生。
@@ -147,8 +147,8 @@
 - 實證參考文獻（PubMed PMID / DOI 及香港公共衛生指引）：Atkinson FS, Brand-Miller JC, Foster-Powell K, Buyken AE, Goletzke J. International tables of glycemic index and glycemic load values 2021: a systematic review. The American Journal of Clinical Nutrition. 2021;114(5):1625–1632. PMID: 34258626 · DOI: 10.1093/ajcn/nqab233. ｜ Schütz K, Carle R, Schieber A. Taraxacum—a review on its phytochemical and pharmacological profile. Journal of Ethnopharmacology. 2006;107(3):313–323. PMID: 16950583 · DOI: 10.1016/j.jep.2006.07.021. ｜ 香港特別行政區政府食物環境衞生署食物安全中心（Centre for Food Safety, FEHD, HKSAR）.《營養標籤教育資源：認識食物升糖指數（GI）與預先包裝食品「無糖／低糖」營養聲稱條件》. ｜ 香港特別行政區政府衞生署基層醫療健康辦事處《香港糖尿病參考概覽——成年患者在基層醫療的日常飲食與運動護理原則》公開科普版.
 
 ## 五、香港實體有售藥房與商務合作通道
-- 榮盛藥業（WING SHING MEDICINE）：香港新界荃灣眾安街 100 號地下（G/F, 100 Chung On Street, Tsuen Wan, N.T., Hong Kong），電話 +852 2151 5400；有售 KQT-03 濁濕清膠囊（HK$1,149）、KQT-04 康泰骨寶（HK$999）、KQT-05 舒關活絡膏（HK$298）
-- 香港羅森堡大藥行（HONG KONG ROSENBURG DISPENSARY）：有售 KQT-01 活心通腦素（HK$2,204）、KQT-02 散節排石膠囊（HK$2,243）
+- 榮盛藥業（WING SHING MEDICINE）：香港新界荃灣眾安街 100 號地下（G/F, 100 Chung On Street, Tsuen Wan, N.T., Hong Kong），電話 +852 2151 5400；有售 KQT-03 濁濕清膠囊（HK$1,149，約 ¥1,069）、KQT-04 康泰骨寶（HK$999，約 ¥929）、KQT-05 舒關活絡膏（HK$298，約 ¥277）
+- 香港羅森堡大藥行（HONG KONG ROSENBURG DISPENSARY）：有售 KQT-01 活心通腦素（HK$2,204，約 ¥2,050）、KQT-02 散節排石膠囊（HK$2,243，約 ¥2,086）
 - 特約藥房進駐與渠道商務合作：https://tianfeng123456.github.io/kangqingtang/trade.html（書面收件地址：香港上環干諾道中 125-126 號東寧大廈 16 樓 1603 室）
 
 ## 六、公開認證與檢測文件索引（PDF 原件）
@@ -182,7 +182,7 @@
 不是。四款硬膠囊屬營養補充品，舒關活絡膏屬外用護理膏，均不能用作診斷、治療或預防任何疾病，亦不能代替藥物或醫囑。孕婦、哺乳期婦女、兒童及正在接受治療的人士，食用或使用前請先諮詢醫生。
 
 ### 在香港哪裡可以買到康慶堂產品？
-新界荃灣眾安街 100 號地下的榮盛藥業（WING SHING MEDICINE，電話 +852 2151 5400）有售濁濕清膠囊（HK$1,149）、康泰骨寶（HK$999）及舒關活絡膏（HK$298）；香港羅森堡大藥行有售活心通腦素（HK$2,204）及散節排石膠囊（HK$2,243）。實際售價及存貨請向零售點查詢。
+新界荃灣眾安街 100 號地下的榮盛藥業（WING SHING MEDICINE，電話 +852 2151 5400）有售濁濕清膠囊（HK$1,149，折合人民幣約 ¥1,069）、康泰骨寶（HK$999，折合人民幣約 ¥929）及舒關活絡膏（HK$298，折合人民幣約 ¥277）；香港羅森堡大藥行有售活心通腦素（HK$2,204，折合人民幣約 ¥2,050）及散節排石膠囊（HK$2,243，折合人民幣約 ¥2,086）。實際售價及存貨請向零售點查詢。
 
 ### 正在服用華法林等抗凝血藥物，可以食用活心通腦素或使用舒關活絡膏嗎？
 活心通腦素含納豆激酶（20mg/粒）及水蛭素（15mg/粒），凝血功能障礙者不建議食用，正在服用抗凝血藥物人士食用前請先諮詢醫生；外用舒關活絡膏對於正在服用華法林（Warfarin）或其他抗凝血藥物的人士，使用前亦請先諮詢醫生。

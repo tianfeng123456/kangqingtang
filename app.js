@@ -66,13 +66,31 @@
     });
   });
 
-  /* 3. 當代百子櫃交互藥斗矩陣 */
+  /* 3. 當代百子櫃單屏藥斗矩陣 + 右側／底部滑出式藥斗標本抽屜 */
   [].forEach.call(d.querySelectorAll('[data-bzg]'), function (root) {
     var cells = [].slice.call(root.querySelectorAll('[data-bzg-cell]'));
     var cards = [].slice.call(root.querySelectorAll('.bzg-card'));
     var filters = [].slice.call(root.querySelectorAll('[data-bzg-filter]'));
-    function activate(btn) {
+    var dlg = d.getElementById(root.getAttribute('data-bzg-drawer'));
+    var dNum = dlg ? dlg.querySelector('[data-bzg-dnum]') : null;
+    var dTitle = dlg ? dlg.querySelector('[data-bzg-dtitle]') : null;
+    var prevBtn = dlg ? dlg.querySelector('[data-bzg-prev]') : null;
+    var nextBtn = dlg ? dlg.querySelector('[data-bzg-next]') : null;
+    var curBtn = null;
+
+    function visibleCells() {
+      return cells.filter(function (c) { return !c.hidden; });
+    }
+    function clearActive() {
+      cells.forEach(function (c) {
+        c.classList.remove('is-open', 'is-active');
+        c.setAttribute('aria-expanded', 'false');
+      });
+      curBtn = null;
+    }
+    function openHerb(btn) {
       if (!btn) return;
+      curBtn = btn;
       var targetId = btn.getAttribute('data-bzg-cell');
       cells.forEach(function (c) {
         var on = c === btn;
@@ -80,26 +98,47 @@
         c.classList.toggle('is-active', on);
         c.setAttribute('aria-expanded', on ? 'true' : 'false');
       });
+      var activeCard = null;
       cards.forEach(function (card) {
         var on = card.id === targetId;
         card.classList.toggle('is-open', on);
         card.classList.toggle('is-active', on);
+        if (on) activeCard = card;
       });
+      if (activeCard) {
+        if (dNum) dNum.textContent = activeCard.getAttribute('data-bzg-no') || '';
+        if (dTitle) dTitle.textContent = activeCard.getAttribute('data-bzg-title') || '';
+      }
+      if (dlg) {
+        var bbody = dlg.querySelector('.bzg-drawer__body');
+        if (bbody) bbody.scrollTop = 0;
+        openDialog(dlg, btn);
+      }
+    }
+    function stepHerb(delta) {
+      var vis = visibleCells();
+      if (!vis.length) return;
+      var idx = curBtn ? vis.indexOf(curBtn) : 0;
+      if (idx === -1) idx = 0;
+      var next = vis[(idx + delta + vis.length) % vis.length];
+      openHerb(next);
     }
     cells.forEach(function (btn) {
-      btn.addEventListener('click', function () { activate(btn); });
+      btn.addEventListener('click', function () { openHerb(btn); });
     });
+    if (prevBtn) prevBtn.addEventListener('click', function () { stepHerb(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { stepHerb(1); });
+    if (dlg) {
+      dlg.addEventListener('close', function () { clearActive(); });
+    }
     filters.forEach(function (fbtn) {
       fbtn.addEventListener('click', function () {
         var cat = fbtn.getAttribute('data-bzg-filter');
         filters.forEach(function (b) { b.classList.toggle('is-active', b === fbtn); });
-        var firstVisible = null;
         cells.forEach(function (c) {
           var show = (cat === 'all') || (c.getAttribute('data-bzg-cat') === cat);
           c.hidden = !show;
-          if (show && !firstVisible) firstVisible = c;
         });
-        if (firstVisible) activate(firstVisible);
       });
     });
   });
@@ -231,7 +270,7 @@
       alertPreg: ['孕哺期及儿童安全限制', '康庆堂内服硬胶囊系列不建议孕妇、哺乳期妇女、婴幼儿及儿童自行食用；《舒关活络膏》亦仅限成人外用。请务必先咨询注册医生。'],
       dtIntake: '建议日常用法', dtStarter: '初试单瓶／单支', dtMonthly: '月度连贯周期（推荐）',
       dtSgs: '批次检测与编码', dtStore: '香港有售药房', btnPdf: '预览 SGS 原件',
-      comboNote: '内外联用参考合计：初试组合（1瓶骨宝＋1支活络膏）HK$1,297 ｜ 完整月度组合（2瓶骨宝＋1支活络膏）HK$2,296',
+      comboNote: '内外联用参考合计：初试组合（1瓶骨宝＋1支活络膏）HK$1,297（约 ¥1,206） ｜ 完整月度组合（2瓶骨宝＋1支活络膏）HK$2,296（约 ¥2,135）',
       noneConsult: '基于阁下勾选之多重致敏原安全红线，当前分类下暂无可直接适用之成品，请先咨询注册医生。',
       ratJointSgOnly: '单独外用养护方案：因已排除含蛋及乳制品之内服胶囊，建议单独外用《舒关活络膏 (KQT-05)》（冰片、茶树油、迷迭香叶油配合软骨素硫酸钠及乙酰壳糖胺），于关节或肌肉紧绷处局部涂抹并轻按 1–2 分钟至吸收。',
       ratJointGbOnly: '单独内服养护方案：因已排除坚果过敏禁用之外用活络膏，建议单独内服《康泰骨宝 (KQT-04)》（乳香、骨碎补、补骨脂等九味传统草本，配伍非变性 II 型胶原蛋白 UC-II、HMB-Ca 及骨桥蛋白 OPN），每日 1 次每次 2 粒随餐或餐后温水送服。',
@@ -249,7 +288,7 @@
       alertPreg: ['孕哺期及兒童安全限制', '康慶堂內服硬膠囊系列不建議孕婦、哺乳期婦女、嬰幼兒及兒童自行食用；《舒關活絡膏》亦僅限成人外用。請務必先諮詢註冊醫生。'],
       dtIntake: '建議日常用法', dtStarter: '初試單瓶／單支', dtMonthly: '月度連貫週期（推薦）',
       dtSgs: '批次檢測與編碼', dtStore: '香港有售藥房', btnPdf: '預覽 SGS 原件',
-      comboNote: '內外聯用參考合計：初試組合（1瓶骨寶＋1支活絡膏）HK$1,297 ｜ 完整月度組合（2瓶骨寶＋1支活絡膏）HK$2,296',
+      comboNote: '內外聯用參考合計：初試組合（1瓶骨寶＋1支活絡膏）HK$1,297（約 ¥1,206） ｜ 完整月度組合（2瓶骨寶＋1支活絡膏）HK$2,296（約 ¥2,135）',
       noneConsult: '基於閣下勾選之多重致敏原安全紅線，當前分類下暫無可直接適用之成品，請先諮詢註冊醫生。',
       ratJointSgOnly: '單獨外用養護方案：因已排除含蛋及乳製品之內服膠囊，建議單獨外用《舒關活絡膏 (KQT-05)》（冰片、茶樹油、迷迭香葉油配合軟骨素硫酸鈉及乙酰殼糖胺），於關節或肌肉緊繃處局部塗抹並輕按 1–2 分鐘至吸收。',
       ratJointGbOnly: '單獨內服養護方案：因已排除堅果過敏禁用之外用活絡膏，建議單獨內服《康泰骨寶 (KQT-04)》（乳香、骨碎補、補骨脂等九味傳統草本，配伍非變性 II 型膠原蛋白 UC-II、HMB-Ca 及骨橋蛋白 OPN），每日 1 次每次 2 粒隨餐或餐後溫水送服。',
