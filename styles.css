@@ -143,10 +143,10 @@ table{font-variant-numeric:tabular-nums}
 .chapter--even{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 .chapter--even .chapter__media{order:2}
 .chapter__media,.p-hero__media,.pairing__media{position:relative;background:var(--accent);display:flex;align-items:center;justify-content:center;overflow:hidden;isolation:isolate;padding:0}
-.chapter__media{min-height:clamp(340px,35vw,520px)}
-.prod-photo{margin:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
-.prod-photo__pic{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
-.prod-photo__img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.chapter__media{min-height:clamp(360px,36vw,540px)}
+.prod-photo{margin:0;width:100%;height:auto;flex:none;display:block}
+.prod-photo__pic{display:block;width:100%;height:auto}
+.prod-photo__img{display:block;width:100%;height:auto;transition:transform .65s cubic-bezier(.22,1,.36,1)}
 .prod-photo--heritage{padding:clamp(18px,2.5vw,32px)}
 .prod-photo--heritage .prod-photo__img{height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid rgba(255,255,255,.22);box-shadow:0 22px 48px rgba(0,0,0,.38)}
 .chapter:hover .prod-photo__img{transform:scale(1.018)}
@@ -562,10 +562,8 @@ table{font-variant-numeric:tabular-nums}
 .p-hero__prose{font:500 clamp(17.5px,1.45vw,20px)/1.88 var(--serif);max-width:26em;margin-bottom:20px}
 .p-hero__story p{font-size:15.5px;line-height:1.88;color:var(--muted);max-width:31em}
 .p-hero__story{margin-bottom:12px}
-.p-hero__media{min-height:clamp(420px,42vw,620px);padding:clamp(36px,4.5vw,64px) clamp(18px,2.4vw,36px);align-items:flex-start;overflow:visible}
-.p-hero__media .prod-photo{height:auto;position:sticky;top:calc(var(--head-h) + 28px)}
-.p-hero__media .prod-photo__pic{height:auto}
-.p-hero__media .prod-photo__img{height:auto;aspect-ratio:1267/713}
+.p-hero__media{min-height:clamp(420px,42vw,620px);align-items:flex-start;overflow:clip}
+.p-hero__media .prod-photo{position:sticky;top:var(--head-h)}
 .studio{margin:0;width:min(76%,430px);box-shadow:0 28px 56px rgba(0,0,0,.4)}
 .studio__img{width:100%}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--rule)}
@@ -637,8 +635,7 @@ table{font-variant-numeric:tabular-nums}
 
 .pairing{background:var(--paper-2);border-top:1px solid var(--rule)}
 .pairing__grid{display:grid;grid-template-columns:minmax(0,4.6fr) minmax(0,7.4fr);gap:clamp(28px,4.5vw,72px);align-items:center;padding-block:clamp(56px,7.5vw,104px)}
-.pairing__media{--floor:60px;min-height:360px;padding:40px 24px 0}
-.pairing__media .pm{height:240px}
+.pairing__media{min-height:clamp(320px,32vw,460px);padding:0}
 .pairing__text h2{font-size:clamp(24px,2.6vw,34px);letter-spacing:.08em;margin-bottom:14px}
 .pairing__lead{font:500 clamp(16.5px,1.4vw,19px)/1.82 var(--serif);max-width:30em}
 .pairing__combo{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--text);margin:18px 0}
@@ -795,7 +792,8 @@ dialog::backdrop{background:rgba(9,15,12,.62)}
   .spec__head,.jart-rail{position:static}
   .feature__grid,.p-hero,.legal__grid,.coords__diptych,.dtrack{grid-template-columns:minmax(0,1fr)}
   .feature__aside,.legal__toc{position:static}
-  .p-hero__media{order:-1;min-height:clamp(360px,68vw,520px)}
+  .p-hero__media{order:-1;min-height:0;overflow:hidden}
+  .p-hero__media .prod-photo{position:static}
   .p-hero__body{padding:40px var(--gutter) 52px}
   .intro__grid{grid-template-columns:auto minmax(0,1fr)}
   .intro__gallery{grid-column:2}
@@ -819,7 +817,7 @@ dialog::backdrop{background:rgba(9,15,12,.62)}
   .hero__stage{height:auto;margin-inline:0}
   .chapter,.chapter--even,.entities__grid,.faq__grid,.cabinet__grid,.pairing__grid,.fref-grid,.pairing__combo{grid-template-columns:minmax(0,1fr)}
   .chapter--even .chapter__media{order:0}
-  .chapter__media{min-height:clamp(240px,56vw,420px);padding:0}
+  .chapter__media,.pairing__media{min-height:0;padding:0}
   .chapter__body,.chapter--even .chapter__body{padding:40px var(--gutter) 52px}
   .foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .foot-brand{grid-column:1/-1}
